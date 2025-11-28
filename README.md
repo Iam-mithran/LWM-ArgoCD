@@ -121,7 +121,7 @@ controller:
   replicas: 1
 repoServer:
   replicas: 1
-applicationSet:https://www.youtube.com/watch?v=3tzMmhvD6p0&list=PLYrn63eEqAzYttcyB6On1oH35O5rxgDt4&index=3
+applicationSet:
   replicas: 1
 ```
 
@@ -602,3 +602,4 @@ Subscribe to my **YouTube Channel** – *Learn With Mithran*
 🎯 [Watch Now](https://www.youtube.com/@LearnWithMithran)
 
 ---
+
